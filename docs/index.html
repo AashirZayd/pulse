@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse - Keep your PC up to date</title>
+<meta name="description" content="Pulse is a lightweight, open-source Windows updater for apps, dev tools and hardware drivers.">
+<style>
+  body { margin: 0; padding: 18px 10px 30px; background: #fff; color: #222; font: 13px/1.55 Verdana, Tahoma, Arial, sans-serif; }
+  a { color: #0033cc; }
+  a:visited { color: #551a8b; }
+  #win { max-width: 760px; margin: 0 auto; border: 1px solid #0831d9; border-radius: 8px 8px 0 0; box-shadow: 3px 3px 8px rgba(0,0,0,.35); background: #ece9d8; padding: 0 3px 3px; }
+  #title { display: flex; align-items: center; justify-content: space-between; color: #fff; font: bold 13px Trebuchet MS, Tahoma, sans-serif; padding: 5px 6px;
+    margin: 0 -3px; border-radius: 7px 7px 0 0; text-shadow: 1px 1px 0 #0a246a;
+    background: linear-gradient(#3d95ff 0%, #0a5fe0 12%, #0054e3 50%, #0a5fe0 88%, #0040b0 100%); }
+  #title i { display: inline-block; width: 21px; height: 21px; margin-left: 2px; border: 1px solid #fff; border-radius: 3px; text-align: center; font: bold 12px/19px Verdana; font-style: normal;
+    background: linear-gradient(135deg, #6aa5ff, #1f5fd6); }
+  #title i.x { background: linear-gradient(135deg, #f0937a, #c8391b); }
+  #page { background: #fff; border: 1px solid #919b9c; }
+  #banner { padding: 18px 22px; border-bottom: 3px solid #f58220; background: linear-gradient(#ffffff, #dce9ff); }
+  #banner h1 { margin: 0; font: bold 42px Trebuchet MS, Verdana, sans-serif; letter-spacing: -1px; color: #1f4fb8; text-shadow: 1px 1px 0 #fff, 2px 2px 2px #9bb6e8; }
+  #banner p { margin: 2px 0 0; color: #555; font-size: 14px; }
+  #nav { background: linear-gradient(#f7f9fd, #dfe7f5); border-bottom: 1px solid #a7b8d8; padding: 6px 12px; font-size: 12px; }
+  #nav a { margin-right: 14px; font-weight: bold; text-decoration: none; }
+  #nav a:hover { text-decoration: underline; }
+  #body { padding: 18px 22px 8px; }
+  h2 { margin: 22px 0 8px; padding: 3px 8px; font: bold 14px Trebuchet MS, Verdana, sans-serif; color: #fff; border-radius: 4px;
+    background: linear-gradient(#5b8ee6, #2a5fc4); text-shadow: 1px 1px 0 #1a3f8c; }
+  ul { margin: 6px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  .btn { display: inline-block; margin: 14px 10px 4px 0; padding: 9px 22px; border-radius: 6px; text-decoration: none; font: bold 14px Trebuchet MS, Verdana, sans-serif; color: #fff !important; border: 1px solid #2e6a10;
+    background: linear-gradient(#8fd45a 0%, #5cb82a 50%, #3f9a14 51%, #56b524 100%); text-shadow: 0 -1px 0 #2a6a0a; box-shadow: 0 1px 3px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.55); }
+  .btn:hover { filter: brightness(1.08); }
+  .btn.grey { color: #222 !important; border-color: #8a8a8a; text-shadow: 0 1px 0 #fff;
+    background: linear-gradient(#fdfdfd 0%, #e4e4e4 50%, #cfcfcf 51%, #e2e2e2 100%); }
+  .small { color: #777; font-size: 11px; }
+  .tip { background: #ffffe1; border: 1px solid #000; padding: 8px 12px; margin: 8px 0; box-shadow: 2px 2px 0 rgba(0,0,0,.2); }
+  #status { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; background: #ece9d8; border-top: 1px solid #aca899; padding: 4px 10px; font-size: 11px; color: #333; }
+  #foot { text-align: center; margin: 14px auto 0; max-width: 760px; color: #777; font-size: 11px; }
+</style>
+</head>
+<body>
+<div id="win">
+  <div id="title"><span>Pulse - Windows Updater - Microsoft Internet Explorer</span><span><i>_</i><i>&#9633;</i><i class="x">x</i></span></div>
+  <div id="page">
+    <div id="banner">
+      <h1>Pulse</h1>
+      <p>Keep your PC up to date. Safely.</p>
+    </div>
+    <div id="nav"><a href="#home">Home</a><a href="#features">Features</a><a href="#dev">For Developers</a><a href="#safety">Safety</a><a href="#install">Install</a><a href="https://github.com/AashirZayd/pulse">Source Code</a></div>
+    <div id="body">
+      <a id="home"></a>
+      <p><b>Welcome!</b> Pulse is a tiny, free, open-source updater for Windows. It scans your apps, dev tools and hardware drivers, then updates the ones <i>you</i> pick, one at a time, in the background.</p>
+      <a class="btn" href="https://github.com/AashirZayd/pulse/releases/latest">Download for Windows</a>
+      <a class="btn grey" href="https://github.com/AashirZayd/pulse">View Source</a>
+      <div class="small">Windows 10 / 11 &middot; 64-bit &middot; free and open source</div>
+
+      <h2 id="features">Features</h2>
+      <ul>
+        <li>Scans WinGet apps and non-GPU drivers (Wi-Fi, Bluetooth, audio, chipset, USB, storage)</li>
+        <li>Confirmation before every update, plus an optional restore point</li>
+        <li>Live activity log and an exportable report</li>
+        <li>Updates run one at a time, so installers never collide</li>
+      </ul>
+
+      <h2 id="dev">For Developers</h2>
+      <ul>
+        <li>Global npm and pip packages live in their own <b>Dev Packages</b> tab</li>
+        <li>Nothing there is selected for you, so your projects keep their versions</li>
+        <li>Major version jumps are flagged, and you can pin anything you want left alone</li>
+      </ul>
+
+      <h2 id="safety">Safety Guard</h2>
+      <div class="tip"><b>Important:</b> Pulse never touches Windows OS updates or GPU drivers (NVIDIA, AMD, Intel graphics). This is hard-coded.</div>
+
+      <h2 id="install">How to Install</h2>
+      <ul>
+        <li>Download the setup .exe from the latest release</li>
+        <li>Run it. If SmartScreen warns about an unknown publisher, click <b>More info</b>, then <b>Run anyway</b> (the installer is not code-signed yet)</li>
+        <li>Pulse asks for Administrator rights so silent installs work</li>
+      </ul>
+    </div>
+    <div id="status"><span>Done</span><span>Developed by <b>Aashir Zayd</b> &middot; <a href="https://github.com/AashirZayd">GitHub</a> &middot; <a href="https://github.com/sponsors/AashirZayd">&hearts; Sponsor</a></span></div>
+  </div>
+</div>
+<div id="foot">Best viewed in a modern browser at 1024x768 or higher.</div>
+</body>
+</html>
